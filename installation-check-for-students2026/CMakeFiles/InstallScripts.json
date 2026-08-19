@@ -1,0 +1,10 @@
+{
+	"InstallScripts" : 
+	[
+		"C:/Users/joshb/Documents/installation-check-for-students2026/cmake_install.cmake",
+		"C:/Users/joshb/Documents/installation-check-for-students2026/src/cmake_install.cmake",
+		"C:/Users/joshb/Documents/installation-check-for-students2026/src/app/cmake_install.cmake",
+		"C:/Users/joshb/Documents/installation-check-for-students2026/test/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

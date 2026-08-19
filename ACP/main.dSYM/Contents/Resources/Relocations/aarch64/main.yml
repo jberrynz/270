@@ -1,0 +1,5 @@
+---
+triple:          'arm64-apple-darwin'
+binary-path:     '/Users/maoriduck/Documents/GitHub/MECHENG270/acp_testing/main'
+relocations:     []
+...
